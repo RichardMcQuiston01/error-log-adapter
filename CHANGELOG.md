@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 1.0.0
+
+The first stable release, for the core package and the eleven adapter packages under `packages/`, which all move to `1.0.0`. It is the same code as `1.0.0-rc.1`; nothing changed in the release candidate period.
+
+From this version the packages follow the rules in `docs/versioning-policy.md`: the `ErrorLogAdapter` contract, every adapter, the setup helpers, the `...Like` client types and the `/kit` entry point change in a breaking way only in a major version. Support, deprecation and the supported Node.js versions are set out there too. Security problems are reported through GitHub's private vulnerability reporting (`SECURITY.md`).
+
+Each adapter package's peer range for the core is now `^1.0.0` (it was `^1.0.0-rc.1` in the release candidate).
+
 ## 1.0.0-rc.1
 
 First release candidate for 1.0.0, for the core package and the eleven adapter packages under `packages/` (`-arangodb`, `-cassandra`, `-clickhouse`, `-couchdb`, `-google-sheets`, `-influxdb`, `-memcached`, `-nats`, `-neo4j`, `-rabbitmq`, `-rethinkdb`), which all move to `1.0.0-rc.1`. It is published under the `next` npm tag, so `npm install` still gets 0.16.0 until 1.0.0. From 1.0.0 the package follows the rules in `docs/versioning-policy.md`; the release candidate is not covered by them and can change before 1.0.0.
